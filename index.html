@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mã nguồn website đặt hoa</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        padding: 20px;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      h1 {
+        text-align: center;
+        color: #e91e63;
+      }
+
+      h2 {
+        color: #e91e63;
+        border-bottom: 2px solid #e91e63;
+        padding-bottom: 8px;
+      }
+
+      .code-box {
+        background: #222;
+        color: #f8f8f2;
+        padding: 20px;
+        border-radius: 8px;
+        overflow-x: auto;
+        margin-bottom: 30px;
+      }
+
+      pre {
+        margin: 0;
+        white-space: pre;
+        font-size: 14px;
+        font-family: Consolas, monospace;
+      }
+
+      button {
+        background: #e91e63;
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 10px;
+      }
+
+      button:hover {
+        background: #c2185b;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>MÃ NGUỒN WEBSITE ĐẶT HOA</h1>
+
+      <h2>1. HTML</h2>
+      <button onclick="copyCode('html')">Sao chép HTML</button>
+      <div class="code-box">
+        <pre><code id="html"></code></pre>
+      </div>
+
+      <h2>2. CSS</h2>
+      <button onclick="copyCode('css')">Sao chép CSS</button>
+      <div class="code-box">
+        <pre><code id="css"></code></pre>
+      </div>
+
+      <h2>3. JavaScript</h2>
+      <button onclick="copyCode('js')">Sao chép JavaScript</button>
+      <div class="code-box">
+        <pre><code id="js"></code></pre>
+      </div>
+    </div>
+
+    <script>
+      const htmlCode = `
+        <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+      }
+
+      .contain {
+        width: 1100px;
+        max-width: 100%;
+        margin: 10px auto;
+        background: #fff;
+        border: 1px solid #ddd;
+      }
+
+      .header img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .banner {
+        background: #e91e63;
+      }
+
+      .banner ul {
+        list-style: none;
+        display: flex;
+      }
+
+      .banner ul li a {
+        display: block;
+        padding: 10px 20px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .banner ul li a:hover {
+        background: #c2185b;
+      }
+
+      .content {
+        display: flex;
+        min-height: 400px;
+      }
+
+      .aside {
+        width: 28%;
+        padding: 15px;
+        background: #fff5f8;
+        border-right: 1px solid #ddd;
+      }
+
+      .aside img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        margin-bottom: 10px;
+      }
+
+      .aside p {
+        font-weight: bold;
+        color: #e91e63;
+        margin-bottom: 8px;
+      }
+
+      .aside ul.Hoa {
+        list-style: none;
+      }
+
+      .aside ul.Hoa li a {
+        display: block;
+        padding: 6px 0;
+        color: #333;
+        text-decoration: none;
+        border-bottom: 1px solid #eee;
+      }
+
+      .aside ul.Hoa li a:hover {
+        color: #e91e63;
+      }
+
+      .section {
+        width: 72%;
+        padding: 15px;
+      }
+
+      .section h2 {
+        text-align: center;
+        color: #e91e63;
+        margin-bottom: 15px;
+      }
+
+      .footer {
+        background: #e91e63;
+        color: #fff;
+        text-align: center;
+        padding: 10px;
+      }
+
+      .modal-body .mb-3 {
+        margin-bottom: 12px;
+      }
+    </style>
+    <div class="contain">
+      <div class="header">
+        <img
+          src="../img/mau-banner-dich-vu-dien-hoa-dep-mat-thu-hut-1.jpg"
+          alt="Anh"
+        />
+      </div>
+    <div class="banner">
+        <ul>
+          <li><a href="#">Trang chủ</a></li>
+          <li>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#modalId">
+              Đặt làm hoa
+            </a>
+          </li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <div class="aside">
+          <img src="../img/hinh2.webp" alt="" />
+          <p>Mẫu hoa nổi bật</p>
+
+          <ul class="Hoa">
+            <li><a href="">Hoa hồng nhung</a></li>
+            <li><a href="">Hoa hồng Vàng</a></li>
+            <li><a href="">Hoa Lan</a></li>
+            <li><a href="">Hoa nhiều loại</a></li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Danh sách đặt hàng nhanh</h2>
+
+          <div class="table-responsive">
+            <table class="table table-primary" id="tbDatHang">
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Họ và tên</th>
+                  <th>Số điện thoại</th>
+                  <th>Ngày đặt</th>
+                  <th>Email</th>
+                  <th>Loại hoa</th>
+                  <th>Loại Thanh Toán</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>MSSV: 24634641 - Họ và tên: Phạm Minh Trí - Lớp DHTTT20A_TCTA</p>
+      </div>
+    </div>
+        <!-- Modal -->
+    <div class="modal fade" id="modalId" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Thông tin đặt hàng nhanh</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body">
+            <div class="container-fluid">
+              <div class="mb-3">
+                <label class="form-label">Họ và Tên</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="Hoten"
+                  placeholder="Nhập họ và tên"
+                />
+                <small class="text-danger" id="loiTen"></small>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Số điện thoại</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="Sodienthoai"
+                  placeholder="Nhập SDT"
+                />
+                <small class="text-danger" id="loiSDT"></small>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Ngày đặt</label>
+                <input type="date" class="form-control" id="Ngaydathoa" />
+                <small class="text-danger" id="loiNgay"></small>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email của bạn</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="email"
+                  placeholder="Nhập Email"
+                />
+                <small class="text-danger" id="loiEmail"></small>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Chọn loài hoa</label>
+                <select class="form-select" id="Loaihoa">
+                  <option value="">Chọn loài hoa</option>
+                  <option value="Hoa Hồng">Hoa Hồng</option>
+                  <option value="Hoa Cúc">Hoa Cúc</option>
+                  <option value="Hoa Lan">Hoa Lan</option>
+                </select>
+                <small class="text-danger" id="loiHoa"></small>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Loại Thanh Toán</label>
+
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="Thanhtoan"
+                    id="TienMat"
+                    value="Tiền mặt"
+                  />
+                  <label class="form-check-label" for="TienMat">Tiền Mặt</label>
+                </div>
+
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="Thanhtoan"
+                    id="Chuyenkhoan"
+                    value="Chuyển khoản"
+                  />
+                  <label class="form-check-label" for="Chuyenkhoan"
+                    >Chuyển khoản</label
+                  >
+                </div>
+
+                <small class="text-danger" id="loiThanhToan"></small>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+
+            <button type="button" class="btn btn-primary" id="btnSave">
+              Save
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    //Js
+      document.addEventListener("DOMContentLoaded", function () {
+        let stt = 1;
+
+        document.getElementById("btnSave").onclick = function () {
+          // 1. Lấy dữ liệu người dùng nhập
+          let hoten = document.getElementById("Hoten").value.trim();
+          let sdt = document.getElementById("Sodienthoai").value.trim();
+          let ngay = document.getElementById("Ngaydathoa").value;
+          let email = document.getElementById("email").value.trim();
+          let hoa = document.getElementById("Loaihoa").value;
+          let thanhtoan = document.querySelector(
+            'input[name="Thanhtoan"]:checked',
+          );
+
+          // 2. Biểu thức chính quy
+          let regexTen = /^[\p{L}\s]+$/u;
+          let regexSDT = /^0[0-9]{9}$/;
+          let regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          // 3. Xóa thông báo lỗi cũ
+          document.getElementById("loiTen").innerHTML = "";
+          document.getElementById("loiSDT").innerHTML = "";
+          document.getElementById("loiNgay").innerHTML = "";
+          document.getElementById("loiEmail").innerHTML = "";
+          document.getElementById("loiHoa").innerHTML = "";
+          document.getElementById("loiThanhToan").innerHTML = "";
+
+          let loi = false;
+
+          // 4. Kiểm tra dữ liệu
+          if (!regexTen.test(hoten)) {
+            document.getElementById("loiTen").innerHTML =
+              "Họ tên không hợp lệ!";
+            loi = true;
+          }
+
+          if (!regexSDT.test(sdt)) {
+            document.getElementById("loiSDT").innerHTML =
+              "Số điện thoại phải có 10 số và bắt đầu bằng 0!";
+            loi = true;
+          }
+
+          if (ngay === "") {
+            document.getElementById("loiNgay").innerHTML =
+              "Vui lòng chọn ngày đặt!";
+            loi = true;
+          }
+
+          if (!regexEmail.test(email)) {
+            document.getElementById("loiEmail").innerHTML =
+              "Email không hợp lệ!";
+            loi = true;
+          }
+
+          if (hoa === "") {
+            document.getElementById("loiHoa").innerHTML =
+              "Vui lòng chọn loại hoa!";
+            loi = true;
+          }
+
+          if (!thanhtoan) {
+            document.getElementById("loiThanhToan").innerHTML =
+              "Vui lòng chọn thanh toán!";
+            loi = true;
+          }
+
+          if (loi) {
+            return;
+          }
+         // 5. Thêm đơn hàng vào bảng
+          let tbody = document.querySelector("#tbDatHang tbody");
+          let dong = document.createElement("tr");
+
+          let dulieu = [stt, hoten, sdt, ngay, email, hoa, thanhtoan.value];
+
+          dulieu.forEach(function (giaTri) {
+            let cot = document.createElement("td");
+            cot.textContent = giaTri;
+            dong.appendChild(cot);
+          });
+
+          tbody.appendChild(dong);
+          stt++;
+
+          // 6. Đóng modal
+          let modal = document.getElementById("modalId");
+          bootstrap.Modal.getOrCreateInstance(modal).hide();
+
+          // 7. Xóa dữ liệu sau khi lưu
+          document.getElementById("Hoten").value = "";
+          document.getElementById("Sodienthoai").value = "";
+          document.getElementById("Ngaydathoa").value = "";
+          document.getElementById("email").value = "";
+          document.getElementById("Loaihoa").value = "";
+
+          thanhtoan.checked = false;
+        };
+      });
+    
+
+    `;
+
+      document.getElementById("html").textContent = htmlCode;
+      document.getElementById("css").textContent = cssCode;
+      document.getElementById("js").textContent = jsCode;
+
+      function copyCode(id) {
+        let text = document.getElementById(id).textContent;
+
+        navigator.clipboard
+          .writeText(text)
+          .then(() => alert("Đã sao chép thành công!"));
+      }
+    </script>
+  </body>
+</html>
